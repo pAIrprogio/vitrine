@@ -1,0 +1,19 @@
+README.md
+  s_2ccb190b58d10e::t_1552b0696d655a 34
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.13",
+  "base_commit_sha": "62857fe8eae33d45441bf9cf0e5eb3cc23d66e26",
+  "prompts": {},
+  "sessions": {
+    "s_2ccb190b58d10e": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_104680d85ffertSXmkewAxrxTG",
+        "model": "z-ai/glm-5.2"
+      },
+      "human_author": "Yann Leflour <yleflour@pairprog.io>"
+    }
+  }
+}
